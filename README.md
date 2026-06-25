@@ -142,6 +142,10 @@ Every post should fall into:
 
 👉 Transparency builds **stronger relationships + loyalty** ([Bubble][3])
 
+### 5. Free Learning Resources
+
+* [The Free X Growth Course](https://slappost.app/learn/) — 5 free no-login lessons on growing on X (Twitter): hooks, threads, X's open-source algorithm, replies, and your profile funnel. Free, no login, no email wall.
+
 ---
 
 ## 📚 Case Studies
